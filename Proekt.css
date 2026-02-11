@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    background: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+body.dark{
+    background: #121212;
+}
+
+.ota{
+    background: white;
+    padding: 25px;
+    width: 280px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+body.dark .ota{
+    background: #1e1e1e;
+    color: white;
+}
+
+.rasm{
+    width: 190px;
+    margin: 10px 0;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+button{
+    padding: 6px 14px;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    color: white;
+}
+
+button:active{
+    transform: scale(0.95);
+}
+
+.input{
+    width: 40px;
+    text-align: center;
+    font-size: 16px;
+}
+
+.jami{
+    margin-top: 15px;
+    padding: 12px;
+    background: linear-gradient(135deg,#0c729b,#6b10a8);
+    color: white;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#natija{
+    color: #000000;
+    font-size: 22px;
+}
+
+@keyframes pop{
+    0%{transform:scale(1)}
+    50%{transform:scale(1.2)}
+    100%{transform:scale(1)}
+}
+
+.animate{
+    animation: pop 0.3s ease;
+}
+
+#darkBtn{
+    margin-top: 10px;
+    background: #333;
+}
